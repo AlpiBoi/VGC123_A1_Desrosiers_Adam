@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7268291b6bb13844b96940d6645e7acc
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - leftSpawn: {instanceID: 0}
+  - rightSpawn: {instanceID: 0}
+  - projectilePrefab: {fileID: 7838182715984993505, guid: ac570255a8edad146933e4cf6f258ea4, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
